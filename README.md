@@ -1,6 +1,6 @@
 # FirmView — Official Releases
 
-![Latest Version](https://img.shields.io/badge/release-v1.3.3-0284c7?style=flat-square)
+![Latest Version](https://img.shields.io/badge/release-v1.4.0-0284c7?style=flat-square)
 ![Web Studio](https://img.shields.io/badge/Web_Studio-firmview.pages.dev-059669?style=flat-square)
 ![Privacy](https://img.shields.io/badge/100%25_Local-Zero_Telemetry-10b981?style=flat-square)
 
@@ -10,13 +10,18 @@
 
 ---
 
-## Desktop Downloads (v1.3.3)
+## Desktop Downloads (v1.4.0)
 
 | Platform | Package | Download |
 | :--- | :--- | :--- |
 | **Apple macOS** (Apple Silicon) | `.dmg` (`aarch64`) | [Latest Release Assets](https://github.com/TanishBS/FirmView-Releases/releases/latest) |
 | **Windows** (64-bit) | `.msi` / `.exe` (`x64`) | [Latest Release Assets](https://github.com/TanishBS/FirmView-Releases/releases/latest) |
 | **Linux** (64-bit) | `.AppImage` / `.deb` / `.rpm` | [Latest Release Assets](https://github.com/TanishBS/FirmView-Releases/releases/latest) |
+
+> **macOS First-Launch (unsigned build):** If Gatekeeper shows _"damaged and can't be opened"_, move FirmView to `/Applications` and run:
+> ```bash
+> xattr -cr /Applications/FirmView.app
+> ```
 
 ---
 
