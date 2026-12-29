@@ -1,6 +1,6 @@
 # FirmView — Official Releases
 
-![Latest Version](https://img.shields.io/badge/release-v1.5.0-0284c7?style=flat-square)
+![Latest Version](https://img.shields.io/badge/release-v1.6.0-0284c7?style=flat-square)
 ![Web Studio](https://img.shields.io/badge/Web_Studio-firmview.pages.dev-059669?style=flat-square)
 ![Privacy](https://img.shields.io/badge/100%25_Local-Zero_Telemetry-10b981?style=flat-square)
 
@@ -10,7 +10,7 @@
 
 ---
 
-## Desktop Downloads (v1.5.0)
+## Desktop Downloads (v1.6.0)
 
 | Platform | Package | Download |
 | :--- | :--- | :--- |
