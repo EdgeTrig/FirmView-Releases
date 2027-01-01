@@ -1,0 +1,16 @@
+EdgeTrig Labs Proprietary Software License (Free to Use)
+Copyright (c) 2027 EdgeTrig Labs. All rights reserved.
+
+Permission is granted to individuals and organizations to download and use
+FirmView (web application and desktop binaries) free of charge for personal,
+academic, or internal engineering evaluation and development.
+
+Restrictions:
+1. You may not redistribute, resell, sublicense, or mirror the binaries or
+   application assets without prior written permission from EdgeTrig Labs.
+2. You may not decompile, reverse engineer, or extract source code from the
+   distributed binaries or WebAssembly modules, except where permitted by law.
+3. The software is provided "AS IS", without warranty of any kind, express
+   or implied. EdgeTrig Labs is not liable for any damages arising from its use.
+
+Contact: communications@edgetrig.com
